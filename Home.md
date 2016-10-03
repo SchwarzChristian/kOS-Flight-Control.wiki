@@ -1,25 +1,20 @@
 # kOS Flight Control
-This is a collection of scripts designed for flexible and robust flight automation. 
+A collection of scripts designed for flexible and robust flight automation. 
+This is still work-in-progress.
 
 ## Programs
-### ascend
-`run ascend(<target altitude>)`
-Launches your vessel into circular orbit with the given height.
-
-#### Parameter
-target altitude: height of the target orbit
-
-### cancel
-### execute
-### intercept
-### land
-### plan
-### transfer
+* [[ascend|ascend]]: launch your vessel into orbit
+* [[cancel|cancel]]: cancels a planned command
+* [[execute|execute]]: execute the next manuever node
+* [[intercept|intercept]]: intercept a target
+* [[land|land]]: land at the orbiting body
+* [[plan|plan]]: add a command to the schedule
+* [[transfer|transfer]]: change your orbit
 
 ## Libraries
-### libCalc
-### libCtl
-### libSched
-### libStat
+* [[libCalc|libCalc]]: various calculations
+* [[libCtl|libCtl]]: functions to help you steer your vessel
+* [[libSched|libSched]]: manages delayed execution of commands
+* [[libStat|libStat]]: display statistical data on your terminal
 
 ## missing Features
