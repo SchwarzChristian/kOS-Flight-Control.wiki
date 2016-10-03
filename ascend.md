@@ -1,4 +1,4 @@
-# ascend (Program)
+# ascend (program)
 `run ascend(<target altitude>)`
 
 Launches your vessel into circular orbit with the given height.
