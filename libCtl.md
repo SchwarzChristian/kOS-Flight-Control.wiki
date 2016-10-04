@@ -66,10 +66,28 @@ lock steering to ctlSmoothRotate(nextNode:burnVector:direction).
 ```
 
 ## ctlIntercept
-TODO
+`ctlIntercept(<distance>, [isBody])`
+
+adds an intercept manuever to the current target
+
+### Parameter
+* distance: aimed distance from target (number)
+* isBody: set to true if the target is a celestial body; needed because additional calculations are needed to hit the right distance (not implemented, yet!) (bool, default: false)
+
+### Returns
+undefined
 
 ## ctlHomannTransfer
-TODO
+`ctlHomannTransfer([altitude], [time])`
+
+adds a manuever that changes the opposite side of your orbit to the given altitude
+
+### Parameter
+* altitude: target altitude for the manuever (number, default: altitude at the manuever node)
+* time: time in seconds to the manuever (number, default: time to next apoapsis or periapsis)
+
+### Returns
+undefined
 
 ## ToDo
 * move logging functions to own library
